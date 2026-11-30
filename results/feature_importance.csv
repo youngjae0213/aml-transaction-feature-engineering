@@ -1,0 +1,121 @@
+Feature,Importance,Type,Model
+sender_time_since_last_tx,0.11415331883820055,Engineered,Baseline RF
+sender_amount_ratio,0.09073728987742717,Engineered,Baseline RF
+sender_avg_amount,0.09050028776942133,Engineered,Baseline RF
+Amount Received,0.06521144031636336,Original,Baseline RF
+Amount Paid,0.06420041151133768,Original,Baseline RF
+receiver_time_since_last_tx,0.06096366161904393,Engineered,Baseline RF
+day_of_week,0.055262223601103305,Engineered,Baseline RF
+receiver_amount_ratio,0.04801877949097215,Engineered,Baseline RF
+sender_tx_count_24h,0.04773800559296522,Engineered,Baseline RF
+receiver_avg_amount,0.04247168585598789,Engineered,Baseline RF
+sender_unique_receivers_24h,0.041652158760246555,Engineered,Baseline RF
+receiver_total_amount_24h,0.03407391225592006,Engineered,Baseline RF
+Hour,0.028035001511524986,Original,Baseline RF
+Payment Format_ACH,0.027543192792951133,Original,Baseline RF
+sender_total_amount_24h,0.02728359736612867,Engineered,Baseline RF
+receiver_unique_senders_24h,0.027103533664220424,Engineered,Baseline RF
+receiver_tx_count_24h,0.019915417434309288,Engineered,Baseline RF
+receiver_tx_count_1h,0.015012902902131262,Engineered,Baseline RF
+is_first_transfer,0.013199865060448361,Engineered,Baseline RF
+sender_tx_count_1h,0.009143991434259495,Engineered,Baseline RF
+Payment Format_Credit Card,0.008566997393437132,Original,Baseline RF
+Payment Currency_Saudi Riyal,0.005379026081676518,Original,Baseline RF
+Payment Format_Cheque,0.0049082471002976176,Original,Baseline RF
+Receiving Currency_US Dollar,0.004814028388731083,Original,Baseline RF
+Payment Currency_US Dollar,0.004640242196370602,Original,Baseline RF
+Payment Currency_Euro,0.004540164763839336,Original,Baseline RF
+pair_tx_count_24h,0.004259128686664064,Engineered,Baseline RF
+Receiving Currency_Euro,0.004060622372967763,Original,Baseline RF
+Receiving Currency_Saudi Riyal,0.003915482301182777,Original,Baseline RF
+is_same_bank,0.0024195319189577328,Engineered,Baseline RF
+Payment Format_Cash,0.0023312485273861198,Original,Baseline RF
+Payment Currency_Yuan,0.001671543720078071,Original,Baseline RF
+Receiving Currency_Swiss Franc,0.001478629037503917,Original,Baseline RF
+Payment Currency_Shekel,0.0014504213584333409,Original,Baseline RF
+Payment Currency_Swiss Franc,0.0014139734837254783,Original,Baseline RF
+Receiving Currency_Shekel,0.0012954738133563479,Original,Baseline RF
+Payment Currency_Canadian Dollar,0.0012791873769643603,Original,Baseline RF
+Receiving Currency_Yuan,0.0012756776307317344,Original,Baseline RF
+Receiving Currency_Ruble,0.0012548376375436892,Original,Baseline RF
+Receiving Currency_Canadian Dollar,0.001202863239577565,Original,Baseline RF
+is_self_transfer,0.001197304730421207,Engineered,Baseline RF
+Payment Currency_Ruble,0.001183538166751291,Original,Baseline RF
+Payment Currency_Rupee,0.0011203407878072214,Original,Baseline RF
+Payment Currency_Yen,0.0011083369451081702,Original,Baseline RF
+Receiving Currency_Rupee,0.0010496778425310822,Original,Baseline RF
+Receiving Currency_UK Pound,0.0010337990414883565,Original,Baseline RF
+Payment Currency_Brazil Real,0.0009857942114378506,Original,Baseline RF
+Payment Currency_UK Pound,0.0009215879831851046,Original,Baseline RF
+Receiving Currency_Yen,0.0008965548959652768,Original,Baseline RF
+Receiving Currency_Mexican Peso,0.0008927479646896807,Original,Baseline RF
+is_cross_currency,0.0008503236505524468,Engineered,Baseline RF
+Receiving Currency_Brazil Real,0.000850252954122726,Original,Baseline RF
+Payment Currency_Australian Dollar,0.0007788835854841766,Original,Baseline RF
+Payment Currency_Mexican Peso,0.0007737799033529975,Original,Baseline RF
+Payment Format_Wire,0.0007073898187865682,Original,Baseline RF
+Receiving Currency_Australian Dollar,0.0006701498146396735,Original,Baseline RF
+Payment Format_Reinvestment,0.00040214747575742456,Original,Baseline RF
+Payment Format_Bitcoin,0.00010260098710667465,Original,Baseline RF
+Payment Currency_Bitcoin,4.875352032457618e-05,Original,Baseline RF
+Receiving Currency_Bitcoin,4.803103609944784e-05,Original,Baseline RF
+Payment Format_ACH,0.26285090484700824,Original,Weighted RF
+is_first_transfer,0.0592728410028567,Engineered,Weighted RF
+sender_time_since_last_tx,0.057834847174351806,Engineered,Weighted RF
+pair_tx_count_24h,0.05608627219741836,Engineered,Weighted RF
+sender_total_amount_24h,0.053894636247323977,Engineered,Weighted RF
+sender_tx_count_1h,0.048737308697650764,Engineered,Weighted RF
+Amount Received,0.04673397752915875,Original,Weighted RF
+sender_unique_receivers_24h,0.03988639086301643,Engineered,Weighted RF
+sender_tx_count_24h,0.039115239129364814,Engineered,Weighted RF
+receiver_time_since_last_tx,0.037838568890290844,Engineered,Weighted RF
+Amount Paid,0.03123258705727792,Original,Weighted RF
+Payment Format_Cheque,0.031137072000941745,Original,Weighted RF
+receiver_amount_ratio,0.025862703763559546,Engineered,Weighted RF
+sender_avg_amount,0.024946389827694367,Engineered,Weighted RF
+sender_amount_ratio,0.023506881931841753,Engineered,Weighted RF
+Payment Format_Credit Card,0.020883296295727164,Original,Weighted RF
+receiver_avg_amount,0.014980503170895339,Engineered,Weighted RF
+Payment Format_Reinvestment,0.014869996640257984,Original,Weighted RF
+is_self_transfer,0.012064340258444734,Engineered,Weighted RF
+receiver_tx_count_1h,0.011716395113581588,Engineered,Weighted RF
+Hour,0.010674495287214526,Original,Weighted RF
+is_same_bank,0.010558154654492882,Engineered,Weighted RF
+receiver_total_amount_24h,0.010398043376455921,Engineered,Weighted RF
+day_of_week,0.009926970356964488,Engineered,Weighted RF
+receiver_unique_senders_24h,0.005930269490629906,Engineered,Weighted RF
+Payment Currency_Saudi Riyal,0.005782292009744965,Original,Weighted RF
+receiver_tx_count_24h,0.00559657645468502,Engineered,Weighted RF
+Receiving Currency_Saudi Riyal,0.005226744403473507,Original,Weighted RF
+Payment Format_Cash,0.004462205882068586,Original,Weighted RF
+is_cross_currency,0.0027748093881258314,Engineered,Weighted RF
+Receiving Currency_Euro,0.001376972001506241,Original,Weighted RF
+Payment Currency_US Dollar,0.0013758790372593763,Original,Weighted RF
+Receiving Currency_US Dollar,0.0012017610736265556,Original,Weighted RF
+Payment Currency_Euro,0.0011983823020207127,Original,Weighted RF
+Payment Format_Bitcoin,0.000957845831505562,Original,Weighted RF
+Payment Currency_Bitcoin,0.0008598677561799514,Original,Weighted RF
+Receiving Currency_Bitcoin,0.0006788028239857751,Original,Weighted RF
+Payment Format_Wire,0.0005613311069852913,Original,Weighted RF
+Payment Currency_Swiss Franc,0.0004310647699828197,Original,Weighted RF
+Receiving Currency_Yuan,0.0004297772921899465,Original,Weighted RF
+Payment Currency_Canadian Dollar,0.00041955731026053274,Original,Weighted RF
+Receiving Currency_Swiss Franc,0.00040882614610397825,Original,Weighted RF
+Payment Currency_Shekel,0.000402601291154704,Original,Weighted RF
+Payment Currency_Yuan,0.0003821794685282887,Original,Weighted RF
+Receiving Currency_Brazil Real,0.00037255178525833285,Original,Weighted RF
+Payment Currency_Rupee,0.00036206663388209403,Original,Weighted RF
+Receiving Currency_Shekel,0.0003616284246850515,Original,Weighted RF
+Payment Currency_Brazil Real,0.00033667446657861653,Original,Weighted RF
+Receiving Currency_Canadian Dollar,0.0003341071290226682,Original,Weighted RF
+Payment Currency_UK Pound,0.00030417415277566033,Original,Weighted RF
+Receiving Currency_Yen,0.00029873683445714755,Original,Weighted RF
+Receiving Currency_Ruble,0.0002956518823379992,Original,Weighted RF
+Payment Currency_Mexican Peso,0.0002842710779626394,Original,Weighted RF
+Payment Currency_Yen,0.00025442273936679985,Original,Weighted RF
+Receiving Currency_Mexican Peso,0.0002505890016913836,Original,Weighted RF
+Receiving Currency_Rupee,0.0002474732706140839,Original,Weighted RF
+Receiving Currency_UK Pound,0.0002458219450989105,Original,Weighted RF
+Receiving Currency_Australian Dollar,0.00024256618259568472,Original,Weighted RF
+Payment Currency_Ruble,0.00017935959098954845,Original,Weighted RF
+Payment Currency_Australian Dollar,0.00016334272887520953,Original,Weighted RF

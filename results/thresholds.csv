@@ -1,0 +1,5 @@
+Model,Threshold
+Baseline RF,0.5
+Threshold RF,0.19266117304687172
+Weighted RF,0.5
+Weighted + Threshold RF,0.9029843732451185

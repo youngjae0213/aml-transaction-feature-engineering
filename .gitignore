@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+models/
+AML_Feature_Engineering/
+HI-*.csv
+LI-*.csv
+*.npy
+*.npz
+*.joblib
+*.zip
+.env

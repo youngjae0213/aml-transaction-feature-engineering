@@ -1,0 +1,3 @@
+Model,Features,Training Time (seconds)
+Baseline RF,60,1047.83719187
+Weighted RF,60,810.7879340450004
