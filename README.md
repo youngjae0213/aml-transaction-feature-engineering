@@ -1,4 +1,4 @@
-# Detecting money laundering with account history
+# Anti-Money Laundering Detection Using Machine Learning and Feature Engineering
 
 **Can the same Random Forest catch more laundering transactions while flagging fewer legitimate ones?** On IBM's synthetic HI-Small test set, adding 20 transaction and account-history features to the original 40 inputs increased detections from **372 to 783** and reduced false alerts from **1,687 to 692**. Both runs used an unweighted Random Forest with a decision threshold chosen separately on validation data.
 
