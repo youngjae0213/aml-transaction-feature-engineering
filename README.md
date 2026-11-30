@@ -2,7 +2,7 @@
 
 **Can the same Random Forest catch more laundering transactions while flagging fewer legitimate ones?** On IBM's synthetic HI-Small test set, adding 20 transaction and account-history features to the original 40 inputs increased detections from **372 to 783** and reduced false alerts from **1,687 to 692**. Both runs used an unweighted Random Forest with a decision threshold chosen separately on validation data.
 
-This repository documents Youngjae Lee's feature-engineering experiment for *Data Science for Mechanical Systems*. The 40-feature reference results are credited to [Jerry Li's team baseline](https://github.com/jerry-lbz/AML-Transaction-Detection); the notebook trains the 60-feature models and compares them with Jerry's reported metrics. It does not retrain the 40-feature models.
+This repository documents Youngjae Lee's feature-engineering experiment for *Data Science for Mechanical Systems*. The 40-feature reference results are credited to [Jerry's baseline](https://github.com/jerry-lbz/AML-Transaction-Detection); the notebook trains the 60-feature models and compares them with Jerry's reported metrics. It does not retrain the 40-feature models.
 
 ## 1. Data and evaluation design
 
